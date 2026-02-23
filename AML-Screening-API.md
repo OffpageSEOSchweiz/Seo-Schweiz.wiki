@@ -1,4 +1,4 @@
-**The Significance of AML Screening APIs in Modern Financial Institutions**
+## The Significance of AML Screening APIs in Modern Financial Institutions
 
 In the contemporary financial landscape, compliance with Anti-Money Laundering (AML) regulations has become paramount for institutions aiming to preempt illicit activities and uphold their reputations. The integration of technology in this domain has led to the development of AML Screening Application Programming Interfaces (APIs), which serve as critical tools for automating compliance processes. This paper explores the functionality, advantages, and implications of employing AML Screening APIs within financial organizations.
 
