@@ -1,4 +1,4 @@
-**Analysis of Criminal Watchlist Data**
+## Analysis of Criminal Watchlist Data
 
 Criminal watchlists serve as critical tools for law enforcement agencies worldwide, enabling the identification and monitoring of individuals who pose a potential threat to public safety. These lists are typically compiled based on intelligence regarding criminal activities, threats to national security, and various other indicators deemed relevant by law enforcement authorities. The analysis of criminal watchlist data reveals insights into patterns of criminal behavior, the effectiveness of preventive measures, and the broader implications for society.
 
