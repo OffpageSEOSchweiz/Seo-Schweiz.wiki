@@ -71,7 +71,7 @@ Mastering sanctions screening checks is an ongoing effort that requires a multif
 
 Successfully navigating the complexities of sanctions compliance not only protects institutions from regulatory repercussions but also contributes to the stability and integrity of the global financial system. Embracing these best practices will position financial organizations to meet present challenges and adapt to future regulatory landscapes effectively.
 
-Other References****
+**Other References**
 
 [Sanction Lists](https://github.com/OffpageSEOSchweiz/Seo-Schweiz/wiki/Sanction-Lists) - [PEP-Sources](https://github.com/OffpageSEOSchweiz/Seo-Schweiz/wiki/PEP-Sources) - [Criminal Watchlist](https://github.com/OffpageSEOSchweiz/Seo-Schweiz/wiki/Criminal-Watchlist-Data) - [Data AML Screening API](https://github.com/OffpageSEOSchweiz/Seo-Schweiz/wiki/AML-Screening-API) - [Ongoing Monitoring](https://github.com/OffpageSEOSchweiz/Seo-Schweiz/wiki/Ongoing-Monitoring) 
 
