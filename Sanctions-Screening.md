@@ -1,7 +1,7 @@
 
 # Mastering Sanctions Screening Checks: Best Practices for Financial Institutions
 
-In an increasingly interconnected world, financial institutions play a critical role in ensuring compliance with sanctions regulations. These regulations are designed to prevent illicit activities such as money laundering, terrorism financing, and other forms of financial misconduct. Proper [sanction screening](https://dilisense.com/en) checks are essential for protecting financial institutions from reputational damage and hefty fines. This document outlines best practices that can guide financial institutions in mastering sanctions screening checks.
+In an increasingly interconnected world, financial institutions play a critical role in ensuring compliance with sanctions regulations. These regulations are designed to prevent illicit activities such as money laundering, terrorism financing, and other forms of financial misconduct. Proper [sanctions screening](https://dilisense.com/en) checks are essential for protecting financial institutions from reputational damage and hefty fines. This document outlines best practices that can guide financial institutions in mastering sanctions screening checks.
 
 **Understanding Sanctions and Their Importance**
 
